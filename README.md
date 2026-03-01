@@ -1,0 +1,2 @@
+# penjual
+tugas pak amin
